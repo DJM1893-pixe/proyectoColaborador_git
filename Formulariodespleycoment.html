@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h2>Formulario de satisfaccion</h2>
+
+     <form action="">
+      <p><!--lista deplegable utilizando select y el atributo name para generar un elemento de 
+        control-->
+        <label for="">califica nuestro servicio</label>
+        <select name="Califica tu experiencia">
+        <option value="value1">1 estrella</option>
+        <option value="value1">2 estrellas</option>
+        <option value="value1">3 estrellas</option>
+        <option value="value1">4 estrellas</option>
+        <option value="value1"selected>5 estrellas</option>
+        </select>
+        <!---el select en la opcion 5 indica que va a aparecerle como sugerido al usuario
+        esta opcion-->
+      </p>
+
+        <p>
+        <label for="">Añade tus comentarios</label>
+        <textarea name="comentarios" rows="6" cols="20" maxlength="300" placeholder="Dejanos tus comentarios"></textarea>
+            <!--rows= lineas de texto permitidas-->
+            <!--cols=control de anchura del cuadro de texto-->
+            <!----maxlength= cantidad de caracteres permitidos en el cuadro de texto, ofrece control
+            y no permite extenderse-->
+    </p>
+
+      <p>
+        <button type="submit">Enviar Formulario</button>
+    </p>
+</body>
+</html>
